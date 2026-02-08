@@ -1,0 +1,9 @@
+float64 timestamp
+uint32 sequence_num 
+int8 mode
+uint16 status
+int32 position
+float32 velocity
+float32 torque
+uint8 direction
+uint8 error_code

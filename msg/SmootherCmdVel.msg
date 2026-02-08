@@ -1,0 +1,4 @@
+float64 timestamp_smoother_cmd
+uint32 sequence_num_smoother_cmd
+float32 linear_vel
+float32 angular_vel

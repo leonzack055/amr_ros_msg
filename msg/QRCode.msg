@@ -1,0 +1,10 @@
+# x轴绝对位置
+int32 x
+# y轴绝对位置
+int32 y
+# 绝对角度值
+int32 angle
+# 标签号，表示小车当前位置
+uint64 tagnum
+# 是否读到码
+int8 np

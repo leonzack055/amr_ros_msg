@@ -1,0 +1,9 @@
+float64 timestamp
+uint32 sequence_num 
+int8 mode
+int32 left_position
+int32 right_position
+float32 left_position_ratio
+float32 right_position_ratio
+float32 left_velocity
+float32 right_velocity

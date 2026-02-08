@@ -1,0 +1,1 @@
+int8 warning_state

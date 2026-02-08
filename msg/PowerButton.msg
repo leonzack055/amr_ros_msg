@@ -1,0 +1,3 @@
+bool is_pressed
+float32 press_duration
+bool long_press_triggered

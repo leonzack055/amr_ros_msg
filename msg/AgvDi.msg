@@ -1,0 +1,5 @@
+uint8 rear_collision_status
+uint8 tf_camera_status
+uint8 rise_shock_status
+uint8 fall_shock_status
+uint8 rotate_shock_status

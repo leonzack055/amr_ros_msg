@@ -1,0 +1,3 @@
+bool charge_discharge_status
+int8 battery_soc
+int8 battery_warning

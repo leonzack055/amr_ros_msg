@@ -1,0 +1,3 @@
+string agv_target_node
+string agv_task
+uint8 agv_status

@@ -1,0 +1,5 @@
+uint8 POWER_INIT=1 
+uint8 POWER_ON=2
+uint8 POWER_SHUTDOWN=3
+uint8 POWER_ERROR=4
+uint8 state
